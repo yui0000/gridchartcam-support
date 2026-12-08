@@ -4,28 +4,56 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Support - SimpleGridCam</title>
+  <script>
+    // 端末の言語が日本語以外なら、その言語のページへ移る(言語の切り替えから来た時は ?lang= が付くので移らない)
+    (function () {
+      if (/[?&]lang=/.test(location.search)) return;
+      var lang = ((navigator.languages && navigator.languages[0]) || navigator.language || "").toLowerCase();
+      if (lang === "" || /^ja(-|$)/.test(lang)) return;
+      var suffix = /^ko(-|$)/.test(lang) ? "-ko" : /^zh(-|$)/.test(lang) ? "-zh-Hant" : "-en";
+      location.replace("support" + suffix + ".html");
+    })();
+  </script>
   <style>
     body { font-family: -apple-system, sans-serif; max-width: 680px; margin: 40px auto; padding: 0 24px; color: #333; line-height: 1.7; }
     h1 { font-size: 24px; }
     h2 { font-size: 18px; margin-top: 32px; }
+    .lang { font-size: 14px; }
+    .lang a, .lang span { margin-right: 12px; }
   </style>
 </head>
 <body>
+  <nav class="lang"><span>日本語</span><a href="support-en.html">English</a><a href="support-ko.html">한국어</a><a href="support-zh-Hant.html">繁體中文</a></nav>
   <h1>SimpleGridCam サポート</h1>
 
   <h2>よくある質問</h2>
 
-  <p><strong>Q. グリッド線や水平ガイドが表示されない</strong><br>
-  設定画面でグリッド線の不透明度が下がっていないか、また水平ガイドのトグルがオンになっているかご確認ください。</p>
+  <p><strong>Q. カメラの画面が真っ暗で表示されない</strong><br>
+  iPhoneの「設定」アプリ →「SimpleGridCam」で、カメラへのアクセスがオンになっているかご確認ください。</p>
+
+  <p><strong>Q. 撮った写真が写真アプリに保存されない</strong><br>
+  iPhoneの「設定」アプリ →「SimpleGridCam」→「写真」で、写真の追加を許可してください。</p>
+
+  <p><strong>Q. グリッド線が見えない・薄い</strong><br>
+  シャッターの左の「グリッド設定」をタップし、「不透明度」のスライダーで線の濃さを上げてください。</p>
 
   <p><strong>Q. 縦線・横線の数を変更したい</strong><br>
-  設定画面の「横線の数」「縦線の数」のドロップダウンから本数を選択できます。</p>
+  シャッターの左の「グリッド設定」をタップし、「横線」「縦線」のスライダーで本数を選べます。撮影しながら変更できます。</p>
+
+  <p><strong>Q. 水平ガイドが表示されない</strong><br>
+  右上の歯車のボタンから設定画面を開き、「水平ガイドを表示」がオンになっているかご確認ください。端末が水平になると、表示の色が変わって知らせます。</p>
+
+  <p><strong>Q. グリッド線は写真に写りますか</strong><br>
+  写りません。グリッド線と水平ガイドは撮影中の画面にだけ表示され、保存される写真には入りません。</p>
 
   <p><strong>Q. 購入したのにアンロックされない</strong><br>
   設定画面の「購入を復元」をタップしてください。同じ Apple ID でサインインしていれば復元できます。</p>
 
+  <p><strong>Q. 配られたコードを使いたい</strong><br>
+  設定画面の「購入」の欄、またはトライアル期間の終了後に表示される画面で「コードを使う」をタップし、コードを入力してください。コードを使うと、購入した時と同じく、すべての機能をずっとご利用いただけます。購入済みの時、設定画面には「コードを使う」は表示されません。</p>
+
   <p><strong>Q. トライアル期間が終了して使えなくなった</strong><br>
-  設定画面の「購入」セクションから買い切り価格でご購入いただくと、以降すべての機能を継続してご利用いただけます。</p>
+  初めて起動してから7日間は、すべての機能を無料でお試しいただけます。トライアル期間の終了後に表示される画面、または設定画面の「購入」の欄で「購入する」をタップし、買い切りでご購入いただくと、以降もすべての機能をご利用いただけます。</p>
 
   <h2>お問い合わせ</h2>
   <p>上記で解決しない場合は、以下のメールアドレスまでご連絡ください。</p>

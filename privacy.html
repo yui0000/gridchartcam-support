@@ -3,27 +3,46 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - SimpleGridCam</title>
+  <title>プライバシーポリシー - SimpleGridCam</title>
+  <script>
+    // 端末の言語が日本語以外なら、その言語のページへ移る(言語の切り替えから来た時は ?lang= が付くので移らない)
+    (function () {
+      if (/[?&]lang=/.test(location.search)) return;
+      var lang = ((navigator.languages && navigator.languages[0]) || navigator.language || "").toLowerCase();
+      if (lang === "" || /^ja(-|$)/.test(lang)) return;
+      var suffix = /^ko(-|$)/.test(lang) ? "-ko" : /^zh(-|$)/.test(lang) ? "-zh-Hant" : "-en";
+      location.replace("privacy" + suffix + ".html");
+    })();
+  </script>
   <style>
     body { font-family: -apple-system, sans-serif; max-width: 680px; margin: 40px auto; padding: 0 24px; color: #333; line-height: 1.7; }
     h1 { font-size: 24px; }
     h2 { font-size: 18px; margin-top: 32px; }
+    .lang { font-size: 14px; }
+    .lang a, .lang span { margin-right: 12px; }
   </style>
 </head>
 <body>
-  <h1>Privacy Policy</h1>
-  <p>Last updated: September 16, 2026</p>
+  <nav class="lang"><span>日本語</span><a href="privacy-en.html">English</a><a href="privacy-ko.html">한국어</a><a href="privacy-zh-Hant.html">繁體中文</a></nav>
+  <h1>プライバシーポリシー</h1>
+  <p>最終更新日: 2026年12月8日</p>
 
-  <h2>Information We Collect</h2>
-  <p>SimpleGridCam does not collect any personal information. Camera access is used only to display a grid and level guide overlay on the live preview, and captured photos are saved directly to your device's photo library. No data is transmitted to any external server.</p>
+  <h2>収集する情報</h2>
+  <p>SimpleGridCam は個人情報を収集しません。アカウント登録・解析・広告・トラッキングは使わず、外部のサーバーにデータを送ることはありません。</p>
 
-  <h2>Camera and Photo Library</h2>
-  <p>SimpleGridCam uses your device's camera to show a grid overlay for framing your shots, and requests photo library access only to save the photos you capture. These photos remain on your device and are never uploaded or shared with third parties.</p>
+  <h2>カメラと写真ライブラリ</h2>
+  <p>SimpleGridCam は、撮影中の画面にグリッドを重ねて表示するために端末のカメラを使います。写真ライブラリへのアクセスは、撮影した写真を保存するためだけに求めます。写真は端末の中に残り、アップロードしたり第三者と共有したりすることはありません。</p>
 
-  <h2>Third-Party Services</h2>
-  <p>SimpleGridCam uses Apple's StoreKit for in-app purchases. Apple's privacy policy applies to any purchase transactions.</p>
+  <h2>端末の傾き</h2>
+  <p>水平ガイドを表示するために、端末の傾き(モーションセンサー)を使います。傾きの情報は画面の表示にだけ使い、記録・送信はしません。</p>
 
-  <h2>Contact</h2>
-  <p>If you have any questions, please contact us at: <a href="mailto:yu.yu.app.suport+gridchartcam@outlook.jp">yu.yu.app.suport+gridchartcam@outlook.jp</a></p>
+  <h2>端末に保存するもの</h2>
+  <p>グリッドの設定と、トライアル期間を数えるための初回起動日は、端末の中にだけ保存します。アプリを削除すると消えます。</p>
+
+  <h2>外部のサービス</h2>
+  <p>SimpleGridCam は、アプリ内課金に Apple の StoreKit を使います。購入の取引には Apple のプライバシーポリシーが適用されます。</p>
+
+  <h2>お問い合わせ</h2>
+  <p>ご質問は、次のメールアドレスまでご連絡ください: <a href="mailto:yu.yu.app.suport+gridchartcam@outlook.jp">yu.yu.app.suport+gridchartcam@outlook.jp</a></p>
 </body>
 </html>
